@@ -39,14 +39,14 @@ class Segitiga {
 
     
     public function getInfo() {
-        echo "===== INFORMASI SEGITIGA ======\n";
-        echo "Alas : " . $this->alas . "\n";
-        echo "Tinggi : " . $this->tinggi . "\n";
-        echo "Sisi : " . $this->sisiA . ", " . $this->sisiB . ", " . $this->sisiC . "\n";
-        echo "Luas : " . $this->hitungLuas() . "\n";
-        echo "Keliling : " . $this->hitungKeliling() . "\n";
-        echo "Jenis : " . $this->cekJenis() . "\n";
-        echo "===============================\n\n";
+        echo "===== INFORMASI SEGITIGA ======<br>";
+        echo "Alas : " . $this->alas . "<br>";
+        echo "Tinggi : " . $this->tinggi . "<br>";
+        echo "Sisi : " . $this->sisiA . ", " . $this->sisiB . ", " . $this->sisiC . "<br>";
+        echo "Luas : " . $this->hitungLuas() . "<br>";
+        echo "Keliling : " . $this->hitungKeliling() . "<br>";
+        echo "Jenis : " . $this->cekJenis() . "<br>";
+        echo "===============================<br>";
     }
 }
 ?>
