@@ -26,7 +26,7 @@ class Segitiga {
         return $this->sisiA + $this->sisiB + $this->sisiC;
     }
 
-    // cek jenis segitiga
+    // cek jenis
     public function cekJenis() {
         if ($this->sisiA == $this->sisiB && $this->sisiB == $this->sisiC) {
             return "Sama Sisi";
