@@ -15,7 +15,7 @@ $tugas = [
        ul { list-style: none; padding: 0; }
        li { margin: 10px 0; }
        a { text-decoration: none; color: white; background: #9b59b6; padding: 10px 15px; border-radius: 5px; }
-       a:hover { background: #1e7e34; }
+       a:hover { background: #9b59b6; }
    </style>
 </head>
 <body>
