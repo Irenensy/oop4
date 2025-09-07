@@ -1,7 +1,6 @@
 <?php
-// Daftar file untuk tugas Segitiga
+// file untuk tugas Segitiga
 $tugas = [
-   "classsegitiga.php" => "Class Segitiga",
    "objeksegitiga.php" => "Objek Segitiga",
 ];
 ?>
