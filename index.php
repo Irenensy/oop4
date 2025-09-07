@@ -19,7 +19,7 @@ $tugas = [
    </style>
 </head>
 <body>
-   <h1>File Tugas Segitiga</h1>
+   <h1>File Segitiga</h1>
    <ul>
        <?php foreach ($tugas as $file => $judul): ?>
            <li><a href="<?= $file ?>" target="_blank"><?= $judul ?></a></li>
